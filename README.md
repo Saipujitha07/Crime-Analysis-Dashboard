@@ -1,4 +1,4 @@
-#  Crime Analytics Dashboard (750K+ Records)
+#  Crime Analysis Dashboard (750K+ Records)
 
 <img width="1137" height="638" alt="image" src="https://github.com/user-attachments/assets/d2be8410-b834-42e6-90e5-20aaba1b8ac7" />
 
